@@ -1,0 +1,14 @@
+{
+  "pages/application/02-application-preparation.html": "OPEN_SIM_お申し込み準備_UI構成・掲載原稿.docx",
+  "pages/application/03-web-application.html": "OPEN_SIM_WEBお申し込み_UI構成・掲載原稿.docx",
+  "pages/application/04-store-application.html": "OPEN_SIM_店舗でのお申し込み_UI構成・掲載原稿.docx",
+  "pages/support/02-apn-setting.html": "OPEN_SIM_APN設定ガイド_UI構成・掲載原稿.docx",
+  "pages/support/04-inquiry.html": "OPEN_SIM_お問い合わせページ_UI構成・掲載原稿_改訂版.docx",
+  "pages/company/company-profile.html": "OPEN_SIM_会社概要_UI構成・掲載原稿.docx",
+  "pages/plans/06-plan-change.html": "OPEN_SIM_プラン変更ガイド_SEO原稿.docx",
+  "pages/plans/07-cancellation.html": "OPEN_SIM_解約・MNPガイド_SEO原稿.docx",
+  "pages/plan/about_mnp.html": "Pasted text.txt / existing MNP implementation",
+  "pages/support/troubleshoot.html": "OPEN_SIM_トラブルシュート_UI構成・掲載原稿.docx / existing interactive implementation",
+  "pages/features/*": "Previous user-provided copy summarized from conversation context",
+  "pages/plans/01-04": "Previous user-provided plan, payment, eSIM and SIM-card copy summarized from conversation context"
+}

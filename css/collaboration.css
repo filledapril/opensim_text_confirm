@@ -1,0 +1,300 @@
+/*Collaboration and business pages*/
+
+.collab-page {
+    padding: 38px 0 76px;
+}
+
+.collab-page > section {
+    margin-bottom: 48px;
+}
+
+.collab-page p {
+    color: #536d81;
+    font-size: 13px;
+}
+
+.subheading {
+    margin: 24px 0 12px;
+    color: var(--navy);
+    font-size: 17px;
+}
+
+.collab-steps {
+    display: grid;
+    gap: 10px;
+    margin: 18px 0;
+    padding: 0;
+    list-style: none;
+}
+
+.collab-steps > li,
+.collab-steps > div {
+    display: grid;
+    grid-template-columns: 90px minmax(0, 1fr);
+    align-items: start;
+    gap: 14px;
+    padding: 16px 18px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: #f7fafc;
+}
+
+.collab-steps > li > span,
+.collab-steps > div > span {
+    display: inline-flex;
+    min-height: 30px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background: var(--blue);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 900;
+}
+
+.collab-steps strong {
+    display: block;
+    color: var(--navy);
+    font-size: 14px;
+}
+
+.collab-steps p {
+    grid-column: 2;
+    margin: -6px 0 0;
+    font-size: 12px;
+}
+
+.benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.benefit-grid.two-col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.benefit-card,
+.strength-card {
+    padding: 20px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: #fff;
+}
+
+.benefit-card > span {
+    display: inline-grid;
+    width: 34px;
+    height: 34px;
+    place-items: center;
+    border-radius: 10px;
+    background: var(--sky);
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 900;
+}
+
+.benefit-card h3 {
+    margin: 10px 0 6px;
+    color: var(--navy);
+    font-size: 15px;
+}
+
+.benefit-card p,
+.strength-card p {
+    margin: 0;
+    font-size: 12px;
+}
+
+.market-note {
+    padding: 22px 24px;
+    border: 1px solid #cfe3f0;
+    border-radius: 14px;
+    background: var(--sky2);
+}
+
+.market-note h3 {
+    margin: 6px 0;
+    color: var(--navy);
+    font-size: 18px;
+}
+
+.market-note p {
+    margin: 0 0 8px;
+}
+
+.market-note small {
+    color: #7b8c99;
+    font-size: 10px;
+}
+
+.strength-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.strength-card strong {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--navy);
+    font-size: 13px;
+}
+
+.audience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.audience-grid span {
+    padding: 14px;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    background: #f8fbfd;
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.contact-form {
+    padding: 24px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: #fbfdfe;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.form-grid > label {
+    display: grid;
+    gap: 7px;
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.form-grid > label em {
+    width: max-content;
+    margin-left: 5px;
+    padding: 2px 7px;
+    border-radius: 20px;
+    background: #fff0f4;
+    color: var(--pink);
+    font-size: 10px;
+    font-style: normal;
+}
+
+.form-grid input,
+.form-grid select,
+.form-grid textarea {
+    width: 100%;
+    min-height: 42px;
+    padding: 10px 12px;
+    border: 1px solid #cddde8;
+    border-radius: 8px;
+    background: #fff;
+    color: var(--ink);
+    font: inherit;
+    font-size: 13px;
+}
+
+.form-grid textarea {
+    resize: vertical;
+}
+
+.form-grid input:focus,
+.form-grid select:focus,
+.form-grid textarea:focus {
+    border-color: var(--blue);
+    outline: 3px solid rgba(40, 123, 179, 0.12);
+}
+
+.form-grid .full-width {
+    grid-column: 1 / -1;
+}
+
+.form-grid fieldset {
+    margin: 0;
+    padding: 14px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+}
+
+.form-grid legend {
+    padding: 0 6px;
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.choice-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.choice-grid label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #536d81;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.choice-grid input {
+    width: 16px;
+    min-height: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: var(--blue);
+}
+
+.form-notice,
+.form-status {
+    margin: 14px 0;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.form-status:not(:empty) {
+    padding: 12px;
+    border-radius: 9px;
+    background: var(--sky);
+    color: var(--navy);
+}
+
+@media (max-width: 760px) {
+    .benefit-grid,
+    .benefit-grid.two-col,
+    .strength-grid,
+    .audience-grid,
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .collab-steps > li,
+    .collab-steps > div {
+        grid-template-columns: 1fr;
+    }
+
+    .collab-steps p {
+        grid-column: 1;
+        margin-top: -6px;
+    }
+
+    .contact-form {
+        padding: 16px;
+    }
+
+    .choice-grid {
+        grid-template-columns: 1fr;
+    }
+}

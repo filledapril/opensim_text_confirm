@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="OPEN SIMの通信トラブルや設定に関する確認方法をご案内します。インターネット、音声通話、SMS、eSIMなど、症状に合わせてご確認ください。" name="description"/>
+<title>トラブルシュート｜OPEN SIM サポート</title>
+<link href="../../css/style.css" rel="stylesheet"/>
+<link href="../../css/troubleshoot.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="topbar"><div class="wrap header"><a aria-label="OPEN SIM ホーム" class="logo" href="../../index.html">OPEN<span>SIM</span><small>OPEN MORE POSSIBILITIES</small></a><button aria-controls="primary-nav" aria-expanded="false" class="mobile-nav-toggle" type="button">メニュー <span aria-hidden="true" class="hamburger"></span></button><nav aria-label="メインナビゲーション" class="nav" id="primary-nav"><div class="nav-dropdown" data-menu="features"><button aria-expanded="false" class="nav-trigger" type="button">特徴<span aria-hidden="true" class="chevron"></span></button><div aria-label="特徴メニュー" class="dropdown-panel"><div class="dropdown-heading"><span>特徴</span><small>OPEN SIM GUIDE</small></div><div class="dropdown-links"><a class="dropdown-link" href="../../pages/features/01-open-sim.html"><span class="menu-number">01</span><span class="menu-link-text">OPEN SIMとは</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/features/02-features.html"><span class="menu-number">02</span><span class="menu-link-text">OPEN SIMの特徴</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/features/03-brand-concept.html"><span class="menu-number">03</span><span class="menu-link-text">ブランドコンセプト</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/features/04-user-voices.html"><span class="menu-number">04</span><span class="menu-link-text">ご利用者様の声</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/features/05-recommended.html"><span class="menu-number">05</span><span class="menu-link-text">こんな方におすすめ</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/features/06-network-area.html"><span class="menu-number">06</span><span class="menu-link-text">通信品質・対応エリア</span><span aria-hidden="true" class="menu-arrow">›</span></a></div></div></div><div class="nav-dropdown" data-menu="plans"><button aria-expanded="false" class="nav-trigger" type="button">料金・プラン<span aria-hidden="true" class="chevron"></span></button><div aria-label="料金・プランメニュー" class="dropdown-panel"><div class="dropdown-heading"><span>料金・プラン</span><small>OPEN SIM GUIDE</small></div><div class="dropdown-links"><a class="dropdown-link" href="../../pages/plans/01-plans.html"><span class="menu-number">01</span><span class="menu-link-text">料金プラン一覧・詳細</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/plans/02-payment-methods.html"><span class="menu-number">02</span><span class="menu-link-text">お支払い方法</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/plans/03-esim.html"><span class="menu-number">03</span><span class="menu-link-text">eSIMについて</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/plans/04-sim-card.html"><span class="menu-number">04</span><span class="menu-link-text">SIMカードについて</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/plan/about_mnp.html"><span class="menu-number">05</span><span class="menu-link-text">MNPについて</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/plans/06-plan-change.html"><span class="menu-number">06</span><span class="menu-link-text">プラン変更</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/plans/07-cancellation.html"><span class="menu-number">07</span><span class="menu-link-text">解約について</span><span aria-hidden="true" class="menu-arrow">›</span></a></div></div></div><div class="nav-dropdown" data-menu="application"><button aria-expanded="false" class="nav-trigger" type="button">お申し込み<span aria-hidden="true" class="chevron"></span></button><div aria-label="お申し込みメニュー" class="dropdown-panel"><div class="dropdown-heading"><span>お申し込み</span><small>OPEN SIM GUIDE</small></div><div class="dropdown-links"><a class="dropdown-link" href="../../pages/application/01-application-flow.html"><span class="menu-number">01</span><span class="menu-link-text">ご利用の流れ</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/application/02-application-preparation.html"><span class="menu-number">02</span><span class="menu-link-text">お申し込み準備</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/application/03-web-application.html"><span class="menu-number">03</span><span class="menu-link-text">WEBお申し込み</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/application/04-store-application.html"><span class="menu-number">04</span><span class="menu-link-text">店舗でお申し込み</span><span aria-hidden="true" class="menu-arrow">›</span></a></div></div></div><div class="nav-dropdown" data-menu="support"><button aria-expanded="false" class="nav-trigger" type="button">サポート<span aria-hidden="true" class="chevron"></span></button><div aria-label="サポートメニュー" class="dropdown-panel"><div class="dropdown-heading"><span>サポート</span><small>OPEN SIM GUIDE</small></div><div class="dropdown-links"><a class="dropdown-link" href="../../pages/support/01-faq.html"><span class="menu-number">01</span><span class="menu-link-text">よくあるご質問</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/support/02-apn-setting.html"><span class="menu-number">02</span><span class="menu-link-text">APN設定</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/support/troubleshoot.html"><span class="menu-number">03</span><span class="menu-link-text">トラブルシュート</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/support/04-inquiry.html"><span class="menu-number">04</span><span class="menu-link-text">お問い合わせ</span><span aria-hidden="true" class="menu-arrow">›</span></a></div></div></div><div class="nav-dropdown" data-menu="partnership"><button aria-expanded="false" class="nav-trigger" type="button">店舗・提携<span aria-hidden="true" class="chevron"></span></button><div aria-label="店舗・提携メニュー" class="dropdown-panel"><div class="dropdown-heading"><span>店舗・提携</span><small>OPEN SIM GUIDE</small></div><div class="dropdown-links"><span aria-disabled="true" class="dropdown-link is-disabled" title="現在はページへのリンクを設定していません"><span class="menu-number">01</span><span class="menu-link-text">店舗検索</span><span aria-hidden="true" class="menu-arrow">›</span></span><a class="dropdown-link" href="../../pages/collaboration/partnership.html"><span class="menu-number">02</span><span class="menu-link-text">販売パートナー募集</span><span aria-hidden="true" class="menu-arrow">›</span></a><a class="dropdown-link" href="../../pages/collaboration/business.html"><span class="menu-number">03</span><span class="menu-link-text">法人のお客様</span><span aria-hidden="true" class="menu-arrow">›</span></a></div></div></div><div class="nav-dropdown" data-menu="information"><button aria-expanded="false" class="nav-trigger" type="button">お役立ち情報<span aria-hidden="true" class="chevron"></span></button><div aria-label="お役立ち情報メニュー" class="dropdown-panel"><div class="dropdown-heading"><span>お役立ち情報</span><small>OPEN SIM GUIDE</small></div><div class="dropdown-links"><span aria-disabled="true" class="dropdown-link is-disabled" title="現在はページへのリンクを設定していません"><span class="menu-number">01</span><span class="menu-link-text">公式コラム</span><span aria-hidden="true" class="menu-arrow">›</span></span><span aria-disabled="true" class="dropdown-link is-disabled" title="現在はページへのリンクを設定していません"><span class="menu-number">02</span><span class="menu-link-text">キャンペーン</span><span aria-hidden="true" class="menu-arrow">›</span></span><span aria-disabled="true" class="dropdown-link is-disabled" title="現在はページへのリンクを設定していません"><span class="menu-number">03</span><span class="menu-link-text">お知らせ</span><span aria-hidden="true" class="menu-arrow">›</span></span></div></div></div><a class="nav-company" href="../../pages/company/company-profile.html">会社情報</a><span aria-disabled="true" class="mypage is-disabled" title="現在はページへのリンクを設定していません">マイページ</span></nav></div></header>
+<div class="wrap breadcrumb">
+<a href="../../index.html">ホーム</a>　›　サポート　›　<b>トラブルシュート</b>
+</div>
+<section class="hero" id="top">
+<div class="wrap hero-inner">
+<div>
+<div class="eyebrow">OPEN SIM SUPPORT</div>
+<h1>トラブルシュート</h1>
+<p>OPEN SIMをご利用中に、インターネットや音声通話、SMSなどが正常に利用できない場合は、該当する項目をご確認ください。症状に合わせた確認方法をご案内します。</p>
+</div>
+<div aria-hidden="true" class="hero-art">
+<div class="glow"></div>
+<div class="phone">
+<div class="screen-label">OPEN SIM</div>
+<div class="screen-row"></div><div class="screen-row"></div><div class="screen-row"></div>
+<div class="screen-pill">SUPPORT</div>
+</div>
+<div class="wifi-bubble">HELP</div>
+</div>
+</div>
+</section>
+<main class="wrap troubleshoot-page">
+<div class="status-banner" role="note">
+<span aria-hidden="true" class="status-icon">!</span>
+<div>
+<strong>まずは通信障害情報をご確認ください</strong>
+<p>複数の機能が同時に利用できない場合や、急に通信できなくなった場合は、端末の設定を変更する前に障害・メンテナンス情報をご確認ください。</p>
+</div>
+<button class="text-link" data-trouble-select="8" type="button">障害情報を見る <span aria-hidden="true">›</span></button>
+</div>
+<section aria-labelledby="symptoms-title" class="trouble-nav-section">
+<div class="section-head">
+<div class="section-kicker">FIND BY SYMPTOM</div>
+<h2 id="symptoms-title">症状から探す</h2>
+<p class="lead">該当する症状を選択すると、確認方法が下に表示されます。</p>
+</div>
+<div aria-label="トラブルの種類" class="trouble-nav-grid" role="tablist">
+<button aria-controls="trouble-panel-1" aria-selected="true" class="trouble-tab is-active" data-trouble-select="1" id="trouble-tab-1" role="tab" type="button">
+<span class="trouble-number">01</span><span class="trouble-tab-copy"><strong>インターネットに接続できない</strong><small>データ通信ができない、Webサイトが開かない場合</small></span><span aria-hidden="true" class="trouble-arrow">›</span>
+</button>
+<button aria-controls="trouble-panel-2" aria-selected="false" class="trouble-tab" data-trouble-select="2" id="trouble-tab-2" role="tab" type="button">
+<span class="trouble-number">02</span><span class="trouble-tab-copy"><strong>音声通話ができない</strong><small>電話を発信できない、着信できない場合</small></span><span aria-hidden="true" class="trouble-arrow">›</span>
+</button>
+<button aria-controls="trouble-panel-3" aria-selected="false" class="trouble-tab" data-trouble-select="3" id="trouble-tab-3" role="tab" type="button">
+<span class="trouble-number">03</span><span class="trouble-tab-copy"><strong>SMSを送受信できない</strong><small>SMSが届かない、認証コードを受信できない場合</small></span><span aria-hidden="true" class="trouble-arrow">›</span>
+</button>
+<button aria-controls="trouble-panel-4" aria-selected="false" class="trouble-tab" data-trouble-select="4" id="trouble-tab-4" role="tab" type="button">
+<span class="trouble-number">04</span><span class="trouble-tab-copy"><strong>eSIMの設定ができない</strong><small>QRコードを読み取れない、eSIMを追加できない場合</small></span><span aria-hidden="true" class="trouble-arrow">›</span>
+</button>
+<button aria-controls="trouble-panel-5" aria-selected="false" class="trouble-tab" data-trouble-select="5" id="trouble-tab-5" role="tab" type="button">
+<span class="trouble-number">05</span><span class="trouble-tab-copy"><strong>利用が一時停止された</strong><small>お支払いに関する案内を受け取った場合</small></span><span aria-hidden="true" class="trouble-arrow">›</span>
+</button>
+<button aria-controls="trouble-panel-6" aria-selected="false" class="trouble-tab is-urgent" data-trouble-select="6" id="trouble-tab-6" role="tab" type="button">
+<span class="trouble-number">06</span><span class="trouble-tab-copy"><strong>SIMカード・端末を紛失した</strong><small>SIMやスマートフォンを紛失・盗難された場合</small></span><span aria-hidden="true" class="trouble-arrow">›</span>
+</button>
+<button aria-controls="trouble-panel-7" aria-selected="false" class="trouble-tab" data-trouble-select="7" id="trouble-tab-7" role="tab" type="button">
+<span class="trouble-number">07</span><span class="trouble-tab-copy"><strong>災害・緊急時のご案内</strong><small>緊急通報、緊急速報、災害時の備えについて</small></span><span aria-hidden="true" class="trouble-arrow">›</span>
+</button>
+<button aria-controls="trouble-panel-8" aria-selected="false" class="trouble-tab" data-trouble-select="8" id="trouble-tab-8" role="tab" type="button">
+<span class="trouble-number">08</span><span class="trouble-tab-copy"><strong>通信障害・メンテナンス情報</strong><small>OPEN SIMおよびネットワークの障害情報</small></span><span aria-hidden="true" class="trouble-arrow">›</span>
+</button>
+<button aria-controls="trouble-panel-9" aria-selected="false" class="trouble-tab" data-trouble-select="9" id="trouble-tab-9" role="tab" type="button">
+<span class="trouble-number">09</span><span class="trouble-tab-copy"><strong>JAPANローミングについて</strong><small>大規模災害等における非常時の通信について</small></span><span aria-hidden="true" class="trouble-arrow">›</span>
+</button>
+</div>
+</section>
+<div class="trouble-panels">
+<section aria-labelledby="trouble-tab-1" class="trouble-panel is-active" data-trouble-panel="1" id="trouble-panel-1" role="tabpanel">
+<div class="panel-heading"><span class="section-kicker">01 / DATA &amp; INTERNET</span><h2>インターネットに接続できない場合</h2><p class="lead">モバイルデータ通信ができない、Webサイトが開かない、インターネットにつながらない場合は、以下の項目を順番にご確認ください。</p></div>
+<h3 class="subheading">はじめにご確認ください</h3>
+<ol class="check-steps">
+<li><span>01</span><div><strong>利用開始・回線切り替えが完了しているか確認してください。</strong><p>新規契約の場合は開通手続き、MNPの場合は回線切り替えが完了していないと通信できません。</p></div></li>
+<li><span>02</span><div><strong>電波状況を確認してください。</strong><p>圏外表示の場合は、場所を移動して改善するかお試しください。</p></div></li>
+<li><span>03</span><div><strong>モバイルデータ通信がONになっているか確認してください。</strong><p>あわせて、機内モードがOFFになっていることをご確認ください。</p></div></li>
+<li><span>04</span><div><strong>端末を再起動してください。</strong></div></li>
+<li><span>05</span><div><strong>APNなどのネットワーク設定を確認してください。</strong><p>OSアップデートや端末変更後に設定が必要になる場合があります。</p></div></li>
+<li><span>06</span><div><strong>SIMカードの取り付け状態を確認してください。</strong><p>SIMカードをご利用の場合は、端末の電源を切ってからSIMカードを取り付け直してください。eSIMをご利用の場合は、誤ってeSIMを削除しないでください。</p></div></li>
+</ol>
+<div class="info-box"><strong>ご利用中に突然つながらなくなった場合</strong><ul><li>ご契約中のデータ容量や通信制限の状況をご確認ください。</li><li>お支払い状況や、利用一時停止に関するお知らせが届いていないかご確認ください。</li><li>通信障害・メンテナンス情報をご確認ください。</li></ul></div>
+<div class="warn-box"><strong>ご注意</strong><p>通信エリア内でも、建物内・地下・トンネル・山間部やネットワークの混雑状況などにより、通信が不安定になる場合があります。</p></div>
+<div class="trouble-ctas"><a class="btn secondary" href="02-apn-setting.html">APN設定方法を確認する</a><button class="btn secondary" data-trouble-select="8" type="button">通信障害情報を確認する</button><span aria-disabled="true" class="btn primary is-disabled" title="現在はページへのリンクを設定していません">解決しない場合はお問い合わせ</span></div>
+</section>
+<section aria-labelledby="trouble-tab-2" class="trouble-panel" data-trouble-panel="2" hidden="" id="trouble-panel-2" role="tabpanel">
+<div class="panel-heading"><span class="section-kicker">02 / VOICE CALL</span><h2>音声通話ができない場合</h2><p class="lead">電話を発信できない、着信できない、通話中に接続が切れる場合は、以下をご確認ください。</p></div>
+<h3 class="subheading">確認する項目</h3>
+<ol class="check-steps">
+<li><span>01</span><div><strong>開通・回線切り替えが完了しているか確認してください。</strong><p>新規契約の場合は開通済みか、MNPの場合は回線切り替えが完了しているか確認してください。</p></div></li>
+<li><span>02</span><div><strong>電波状況を確認してください。</strong><p>圏外の場合は場所を移動してお試しください。</p></div></li>
+<li><span>03</span><div><strong>機内モードを切り替えて端末を再起動してください。</strong><p>機内モードを一度ONにしてからOFFに戻し、端末を再起動してください。</p></div></li>
+<li><span>04</span><div><strong>SIMカードを取り付け直してください。</strong><p>SIMカードの場合は、端末の電源を切ってからSIMカードを取り付け直してください。</p></div></li>
+<li><span>05</span><div><strong>端末の対応状況を確認してください。</strong><p>端末が対応する通信方式・周波数帯に対応しているか、SIMロックが解除されているか確認してください。</p></div></li>
+<li><span>06</span><div><strong>VoLTEの設定を確認してください。</strong><p>対応端末・サービスの場合、端末の設定でVoLTEが有効になっているか確認してください。</p></div></li>
+<li><span>07</span><div><strong>お支払い状況・利用状態を確認してください。</strong><p>ご利用料金のお支払い状況や、利用一時停止の状態になっていないか確認してください。</p></div></li>
+</ol>
+<div class="info-box"><strong>それでも通話できない場合</strong><p>特定の場所だけで発着信できない場合は、電波状況や通信障害の可能性があります。別の場所でも同じ症状が発生するか確認してください。</p></div>
+<div class="trouble-ctas"><button class="btn secondary" data-trouble-select="8" type="button">通信障害情報を確認する</button><span aria-disabled="true" class="btn primary is-disabled" title="現在はページへのリンクを設定していません">サポートへ問い合わせる</span></div>
+</section>
+<section aria-labelledby="trouble-tab-3" class="trouble-panel" data-trouble-panel="3" hidden="" id="trouble-panel-3" role="tabpanel">
+<div class="panel-heading"><span class="section-kicker">03 / SMS &amp; VERIFICATION</span><h2>SMSを送受信できない場合</h2><p class="lead">SMSが送信できない、受信できない、SMS認証コードが届かない場合は、次の項目をご確認ください。</p></div>
+<h3 class="subheading">確認する項目</h3>
+<ol class="check-steps">
+<li><span>01</span><div><strong>音声通話が利用できるか確認してください。</strong><p>まず、音声通話の発信・着信ができるか確認してください。通話も利用できない場合は「音声通話ができない場合」をご確認ください。</p><button class="inline-action" data-trouble-select="2" type="button">音声通話の確認ページを見る ›</button></div></li>
+<li><span>02</span><div><strong>電波状況・機内モード・端末の再起動を確認してください。</strong></div></li>
+<li><span>03</span><div><strong>SMSアプリやメッセージ設定を確認してください。</strong><p>受信拒否・ブロック設定が有効になっていないかご確認ください。</p></div></li>
+<li><span>04</span><div><strong>特定のサービスからの認証コードだけが届かない場合</strong><p>送信元サービス側のSMS送信条件や、登録電話番号もご確認ください。</p></div></li>
+<li><span>05</span><div><strong>複数の相手との送受信ができない場合</strong><p>端末・回線の状態をご確認のうえ、サポートへお問い合わせください。</p></div></li>
+</ol>
+<div class="info-box"><strong>ご確認ください</strong><p>SMS認証コードの送信元サービスによっては、送信対象や利用条件が異なる場合があります。特定のサービスのみ受信できない場合は、そのサービス提供元にもご確認ください。</p></div>
+<div class="trouble-ctas"><button class="btn secondary" data-trouble-select="2" type="button">音声通話のトラブルを確認する</button><span aria-disabled="true" class="btn primary is-disabled" title="現在はページへのリンクを設定していません">サポートへ問い合わせる</span></div>
+</section>
+<section aria-labelledby="trouble-tab-4" class="trouble-panel" data-trouble-panel="4" hidden="" id="trouble-panel-4" role="tabpanel">
+<div class="panel-heading"><span class="section-kicker">04 / eSIM SETUP</span><h2>eSIMの設定ができない場合</h2><p class="lead">eSIMの追加や開通がうまくいかない場合は、設定をやり直す前に、以下の項目をご確認ください。</p></div>
+<div class="urgent-notice"><strong>重要：eSIMを削除しないでください</strong><p>ご利用中のeSIMを端末から削除すると、通信できなくなる場合があります。問題解決の案内がない限り、eSIMを削除しないでください。</p></div>
+<h3 class="subheading">設定前に確認すること</h3>
+<ul class="check-list"><li>ご利用端末がeSIMに対応していること。</li><li>端末のSIMロックが解除されていること。</li><li>安定したWi-Fiに接続できること。</li><li>申し込み時に登録したEIDと、設定する端末のEIDが一致していること。</li><li>端末のOSが最新の状態であること。</li></ul>
+<h3 class="subheading">エラーが表示される場合</h3>
+<div class="table-scroll"><table class="support-table"><thead><tr><th>症状・表示</th><th>確認すること</th></tr></thead><tbody>
+<tr><td>「eSIMを追加できない」「コードが無効」など</td><td>QRコードが正しいか、既にインストール済みでないか確認。SIMロック状態で設定を試していないか確認。</td></tr>
+<tr><td>EIDに関するエラー</td><td>申込時に登録したEIDと端末のEIDが一致しているか確認。</td></tr>
+<tr><td>QRコードを読み込んでも進まない</td><td>Wi-Fi接続を確認し、端末を再起動してから案内に従って再度お試しください。</td></tr>
+<tr><td>既にeSIMを追加した可能性がある</td><td>端末のモバイル通信設定にOPEN SIMの回線が表示されているか確認。何度もQRコードを読み込まないでください。</td></tr>
+</tbody></table></div>
+<div class="info-box"><strong>改善しない場合</strong><p>eSIMのインストールに失敗した場合や、誤ってeSIMを削除した場合は、ご自身で何度も設定を繰り返さず、OPEN SIMサポートへお問い合わせください。EID・申込状況を確認のうえ、必要な手続きについてご案内します。</p></div>
+<div class="trouble-ctas"><a class="btn secondary" href="02-apn-setting.html">eSIM・通信設定方法を見る</a><span aria-disabled="true" class="btn primary is-disabled" title="現在はページへのリンクを設定していません">eSIMについて問い合わせる</span></div>
+</section>
+<section aria-labelledby="trouble-tab-5" class="trouble-panel" data-trouble-panel="5" hidden="" id="trouble-panel-5" role="tabpanel">
+<div class="panel-heading"><span class="section-kicker">05 / PAYMENT &amp; SUSPENSION</span><h2>サービスの利用が一時停止された場合</h2><p class="lead">OPEN SIMから利用停止に関するお知らせを受け取った場合は、メールまたはマイページの案内をご確認のうえ、お支払い状況をご確認ください。</p></div>
+<div class="suspension-flow">
+<div class="flow-item"><span>01</span><div><strong>お支払い状況を確認</strong><p>登録しているメールアドレスにお知らせが届いていないか確認し、マイページで未払い金額や請求内容をご確認ください。</p></div></div>
+<div class="flow-item"><span>02</span><div><strong>お支払い方法を確認</strong><p>登録しているお支払い方法が現在も利用可能か確認してください。</p></div></div>
+<div class="flow-item"><span>03</span><div><strong>必要な手続きを行い、利用再開を確認</strong><p>画面の案内に従ってお支払い、再決済、またはお支払い方法の変更を行い、利用再開に関する案内をご確認ください。</p></div></div>
+</div>
+<h3 class="subheading">お支払い方法について確認すること</h3>
+<ul class="check-list"><li>登録情報に誤りがないか、利用期限が切れていないか。</li><li>決済サービス・カード会社・金融機関側で利用制限や保留が発生していないか。</li><li>口座振替等の場合、引き落とし口座の残高や登録状況に問題がないか。</li><li>決済手続き後、OPEN SIM側で入金・決済が確認されているか。</li></ul>
+<div class="warn-box"><strong>利用再開のタイミング</strong><p>お支払いの確認後、利用再開までに時間がかかる場合があります。再開時期は個別の案内をご確認ください。</p></div>
+<div class="trouble-ctas"><span aria-disabled="true" class="btn secondary is-disabled" title="現在はページへのリンクを設定していません">マイページでお支払い状況を確認する</span><span aria-disabled="true" class="btn primary is-disabled" title="現在はページへのリンクを設定していません">お支払いについて問い合わせる</span></div>
+</section>
+<section aria-labelledby="trouble-tab-6" class="trouble-panel" data-trouble-panel="6" hidden="" id="trouble-panel-6" role="tabpanel">
+<div class="panel-heading"><span class="section-kicker">06 / LOST OR STOLEN</span><h2>SIMカード・スマートフォンを紛失した場合</h2><p class="lead">SIMカードやスマートフォンを紛失した、または盗難に遭った場合は、第三者による不正利用を防ぐため、できるだけ早くOPEN SIMサポートへご連絡ください。</p></div>
+<div class="urgent-notice"><strong>お急ぎください</strong><p>紛失・盗難に気づいた場合は、通常のトラブル確認より先に利用停止のご相談を行ってください。</p><span aria-disabled="true" class="urgent-contact is-disabled" title="現在はページへのリンクを設定していません">紛失・盗難をサポートへ連絡する ›</span></div>
+<h3 class="subheading">お手続きの流れ</h3>
+<ol class="check-steps">
+<li><span>01</span><div><strong>別の端末からサポートへ連絡する</strong><p>別のスマートフォン、パソコンなど利用できる端末からOPEN SIMサポートへ連絡してください。</p></div></li>
+<li><span>02</span><div><strong>対象回線の一時停止について確認する</strong><p>契約者本人の確認後、対象回線の一時停止についてご案内します。</p></div></li>
+<li><span>03</span><div><strong>SIMカードが見つかった場合</strong><p>利用再開の手続きについてお問い合わせください。</p></div></li>
+<li><span>04</span><div><strong>見つからない場合</strong><p>SIMカードまたはeSIMの再発行が必要かサポートへご確認ください。</p></div></li>
+</ol>
+<h3 class="subheading">お問い合わせ時にご用意いただきたい情報</h3>
+<ul class="check-list"><li>契約者名</li><li>対象の電話番号（わかる場合）</li><li>登録住所・連絡先</li><li>紛失または盗難に気づいた日時・状況</li></ul>
+<div class="warn-box"><strong>ご注意</strong><p>利用停止中の月額料金やオプション料金の取り扱い、SIM再発行の可否・手数料・所要日数は、OPEN SIMの契約条件に従います。お手続き前にサポートへご確認ください。</p></div>
+</section>
+<section aria-labelledby="trouble-tab-7" class="trouble-panel" data-trouble-panel="7" hidden="" id="trouble-panel-7" role="tabpanel">
+<div class="panel-heading"><span class="section-kicker">07 / EMERGENCY &amp; DISASTER</span><h2>災害・緊急時のご案内</h2><p class="lead">地震や台風などの災害時に備え、端末の緊急速報設定や連絡手段をご確認ください。</p></div>
+<h3 class="subheading">緊急通報について</h3>
+<p>警察・消防・救急などへの緊急通報が必要な場合は、利用可能な電話端末から緊急通報先へ連絡してください。</p>
+<div class="urgent-notice"><strong>OPEN SIMの緊急通報対応について</strong><p>音声SIMでの110番・119番・118番への発信可否、位置情報通知等の条件は、サービス提供元・端末仕様の確認が必要です。確認完了後、対象サービスと注意事項を明記して公開してください。</p></div>
+<h3 class="subheading">緊急速報の設定を確認する</h3>
+<div class="device-info-grid"><div class="device-info-card"><strong>iPhone</strong><p>「設定」から通知・緊急速報に関する項目を開き、緊急速報の受信設定を確認してください。</p></div><div class="device-info-card"><strong>Android</strong><p>「設定」内の安全・緊急情報、通知、緊急速報メール等の項目を確認してください。名称や場所は機種・OSにより異なります。</p></div></div>
+<p class="small-note">緊急速報の受信可否は、端末の対応状況・設定・通信環境などによって異なります。ご利用端末のメーカー公式案内もあわせてご確認ください。</p>
+<h3 class="subheading">災害時に備えて</h3>
+<ul class="check-list"><li>緊急速報の受信設定を事前に確認する。</li><li>家族や身近な方との連絡方法を複数用意する。</li><li>スマートフォンを充電し、モバイルバッテリー等を備える。</li><li>通信障害が発生した場合は、OPEN SIMの障害情報と公的機関の案内を確認する。</li></ul>
+<div class="trouble-ctas"><button class="btn secondary" data-trouble-select="8" type="button">通信障害情報を確認する</button></div>
+</section>
+<section aria-labelledby="trouble-tab-8" class="trouble-panel" data-trouble-panel="8" hidden="" id="trouble-panel-8" role="tabpanel">
+<div class="panel-heading"><span class="section-kicker">08 / NETWORK STATUS</span><h2>通信障害・メンテナンス情報</h2><p class="lead">インターネット、音声通話、SMSなどが広い範囲で利用しづらい場合は、通信ネットワークまたはシステムの障害が発生している可能性があります。</p></div>
+<h3 class="subheading">現在の障害情報</h3>
+<div class="network-status-card"><span aria-hidden="true" class="status-dot"></span><div><strong>現在、OPEN SIMでお知らせする障害・メンテナンス情報はありません。</strong><p>最新の状況はこのページでご案内します。</p></div><span class="status-label">掲載情報なし</span></div>
+<div class="info-box"><strong>運用に関するご案内</strong><p>障害・メンテナンス情報は、実際の状況に応じて「発生中」「調査中」「復旧作業中」「復旧済み」等を表示します。掲載内容と最終更新日時をご確認ください。</p></div>
+<h3 class="subheading">障害情報の表示項目</h3>
+<div class="table-scroll"><table class="support-table"><thead><tr><th>表示項目</th><th>掲載内容</th></tr></thead><tbody>
+<tr><td>発生日時</td><td>障害・メンテナンスの発生日時</td></tr>
+<tr><td>対象サービス</td><td>データ通信／音声通話／SMS／eSIM申込・マイページ等</td></tr>
+<tr><td>影響範囲</td><td>対象地域・対象ユーザー・対象端末など</td></tr>
+<tr><td>状況</td><td>発生中／調査中／復旧作業中／復旧済み</td></tr>
+<tr><td>最終更新</td><td>お知らせを更新した日時</td></tr>
+<tr><td>お客様へのお願い</td><td>再起動など必要な対応、または復旧までお待ちいただく案内</td></tr>
+</tbody></table></div>
+<h3 class="subheading">ネットワーク提供元の障害情報</h3>
+<p>OPEN SIMはNTTドコモの通信ネットワークを利用しています。ネットワーク全体の障害に関する情報は、NTTドコモの公式ページもあわせてご確認ください。</p>
+<div class="trouble-ctas"><a class="btn secondary" href="https://www.docomo.ne.jp/info/network/" rel="noopener noreferrer" target="_blank">NTTドコモの通信障害情報を見る ↗</a></div>
+<h3 class="subheading">障害情報が掲載されていない場合</h3>
+<p>障害情報が確認できない場合は、端末の再起動、モバイルデータ通信、APN設定、SIMカード・eSIMの状態などをご確認ください。改善しない場合は、発生している症状を添えてサポートへお問い合わせください。</p>
+<div class="trouble-ctas"><button class="btn secondary" data-trouble-select="1" type="button">トラブルシュート一覧へ戻る</button><span aria-disabled="true" class="btn primary is-disabled" title="現在はページへのリンクを設定していません">サポートへ問い合わせる</span></div>
+</section>
+<section aria-labelledby="trouble-tab-9" class="trouble-panel" data-trouble-panel="9" hidden="" id="trouble-panel-9" role="tabpanel">
+<div class="panel-heading"><span class="section-kicker">09 / JAPAN ROAMING</span><h2>JAPANローミングについて</h2><p class="lead">JAPANローミング™は、大規模な災害などで契約している携帯電話事業者のネットワークが利用できなくなった場合に、他の事業者の設備を利用して通信手段を確保するための仕組みです。</p></div>
+<div class="info-box"><strong>商標について</strong><p>「JAPANローミング™」は一般社団法人 電気通信事業者協会（TCA）による商標です。</p></div>
+<div class="urgent-notice"><strong>OPEN SIMの対応状況について</strong><p>JAPANローミング™は2026年4月1日に開始された制度です。ただし、OPEN SIMで利用できる機能・対応端末・利用条件は、回線提供元およびサービス仕様の確認が必要です。確認完了前に「OPEN SIMで利用できます」と断定しないでください。</p></div>
+<h3 class="subheading">提供方式について</h3>
+<div class="table-scroll"><table class="support-table"><thead><tr><th>方式</th><th>利用できる機能（制度上の区分）</th></tr></thead><tbody><tr><td>緊急通報のみ方式</td><td>緊急通報（110／119／118）</td></tr><tr><td>フルローミング方式</td><td>緊急通報、音声通話、SMS、データ通信</td></tr></tbody></table></div>
+<p>実際に提供される方式は、障害の状況や関係事業者の判断によって異なります。TCAの案内では、対象となるMNO設備を利用するMVNOのうち、音声通話・SMSの契約がある利用者は緊急通報・音声通話・SMSを利用できる一方、データ通信は一部のMVNOに限られます。OPEN SIMの対象可否は、回線提供元への確認が必要です。</p>
+<h3 class="subheading">ご利用時の注意</h3>
+<ul class="check-list"><li>利用可能な機能は、提供方式・端末の対応状況・契約内容によって異なります。</li><li>通常時の通信サービスとは異なる、非常時のための仕組みです。</li><li>OPEN SIMの利用対象・利用手順・対応端末は、確認後に本ページでご案内します。</li></ul>
+<div class="trouble-ctas"><button class="btn secondary" data-trouble-select="7" type="button">災害・緊急時のご案内を見る</button></div>
+</section>
+</div>
+<div class="bottom-cta">
+<div><h2>お問い合わせの前に</h2><p>端末の再起動、モバイルデータ通信の設定、SIMカードの取り付け状態など、各ページの確認事項をお試しください。改善しない場合は、契約者情報と発生している症状をご用意のうえ、サポート窓口へお問い合わせください。</p></div>
+<div class="cta-actions"><span aria-disabled="true" class="btn primary is-disabled" title="現在はページへのリンクを設定していません">サポートへ問い合わせる</span></div>
+</div>
+</main>
+<footer id="company">
+<div class="wrap">
+<div class="footgrid">
+<div class="footbrand"><a class="logo" href="../../index.html">OPEN<span>SIM</span></a><p>通信の選択肢を、もっとひらく。OPEN SIMは、お客様の利用スタイルに合わせた通信サービスを提供します。</p></div>
+<div class="footcol"><b>サービス</b><span aria-disabled="true" class="is-disabled" title="現在はページへのリンクを設定していません">OPEN SIMの特徴</span><span aria-disabled="true" class="is-disabled" title="現在はページへのリンクを設定していません">料金・プラン</span><span aria-disabled="true" class="is-disabled" title="現在はページへのリンクを設定していません">お申し込み</span></div>
+<div class="footcol"><b>サポート</b><span aria-disabled="true" class="is-disabled" title="現在はページへのリンクを設定していません">よくあるご質問</span><a href="troubleshoot.html">トラブルシュート</a><span aria-disabled="true" class="is-disabled" title="現在はページへのリンクを設定していません">お問い合わせ</span></div>
+<div class="footcol"><b>各種情報</b><span aria-disabled="true" class="is-disabled" title="現在はページへのリンクを設定していません">会社概要</span><span aria-disabled="true" class="is-disabled" title="現在はページへのリンクを設定していません">利用規約</span><span aria-disabled="true" class="is-disabled" title="現在はページへのリンクを設定していません">プライバシーポリシー</span></div>
+</div>
+<div class="copyright">© OPEN SIM. All Rights Reserved.</div>
+</div>
+</footer>
+<script defer="" src="../../js/main.js"></script>
+</body>
+</html>
