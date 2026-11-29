@@ -178,7 +178,7 @@
 
 .content-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(1, minmax(0, 1fr));
     gap: 16px;
     margin: 18px 0;
 }
@@ -349,5 +349,61 @@
 
     .content-breadcrumb {
         padding-top: 14px;
+    }
+}
+
+
+/* Banner */
+.content-card-banner {
+    width: 100%;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #f3f8fd;
+}
+
+.content-card-banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Illustration */
+.content-card-image {
+    width: 100%;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #f5f8fc;
+}
+
+.content-card-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .content-card-banner,
+    .content-card-image {
+        margin-top: 16px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+    .content-card-banner,
+    .content-card-image {
+        margin-top: 14px;
+        border-radius: 10px;
+    }
+
+    .content-card-banner img,
+    .content-card-image img {
+        width: 100%;
+        height: auto;
     }
 }
