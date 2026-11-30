@@ -385,6 +385,42 @@
     object-fit: contain;
 }
 
+/* =================================
+   Communication Quality Page
+================================= */
+
+/* 设备介绍卡片 */
+.content-page .content-grid {
+    grid-template-columns: 1fr;
+}
+
+/* 使用前确认事项 */
+.network-checklist {
+    list-style: none;
+    padding: 0;
+    margin: 18px 0;
+}
+
+.network-checklist li {
+    position: relative;
+    padding: 12px 14px 12px 42px;
+    margin-bottom: 10px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #f8fbfd;
+    color: #485f70;
+    line-height: 1.8;
+}
+
+.network-checklist li::before {
+    content: "✓";
+    position: absolute;
+    left: 14px;
+    top: 12px;
+    color: var(--green);
+    font-weight: 900;
+}
+
 /* Tablet */
 @media (max-width: 1024px) {
     .content-card-banner,
@@ -393,8 +429,13 @@
     }
 }
 
-/* Mobile */
+
+/* 手机端 */
 @media (max-width: 640px) {
+    .content-page .content-grid {
+        grid-template-columns: 1fr;
+    }
+
     .content-card-banner,
     .content-card-image {
         margin-top: 14px;
@@ -407,3 +448,4 @@
         height: auto;
     }
 }
+
